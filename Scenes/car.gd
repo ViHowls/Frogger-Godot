@@ -2,13 +2,17 @@ extends Area2D
 
 var direction = Vector2.LEFT
 var speed = 100
+var colours = [
+	preload("res://graphics/cars/green.png"),
+	preload("res://graphics/cars/red.png"),
+	preload("res://graphics/cars/yellow.png"),	 
+	]
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	if position.x < 0:
 		direction.x = 1
-		print("car direction")
-	if position.x > 0:
-		print("car is right")
+		$Sprite2D.flip_h = true
+	$Sprite2D.texture = colours.pick_random()
 
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.

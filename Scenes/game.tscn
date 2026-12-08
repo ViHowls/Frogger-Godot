@@ -81,6 +81,7 @@ polygon = PackedVector2Array(-24.726768, -17.691956, -26.139732, 52.444008, 236.
 [node name="Timer" type="Node" parent="." unique_id=1112875035]
 
 [node name="CarTimer" type="Timer" parent="Timer" unique_id=648992252]
+wait_time = 0.153
 autostart = true
 
 [node name="Objects" type="Node2D" parent="." unique_id=1710274732]
@@ -170,7 +171,7 @@ position = Vector2(203, 91)
 position = Vector2(204, 115)
 
 [node name="Marker2D5" type="Marker2D" parent="CarStartPositions" unique_id=443598947]
-position = Vector2(204, 144)
+position = Vector2(-203, 140)
 
 [node name="Marker2D6" type="Marker2D" parent="CarStartPositions" unique_id=1537083004]
 position = Vector2(204, 164)
@@ -182,7 +183,19 @@ position = Vector2(204, -51)
 position = Vector2(-203, -95)
 
 [node name="Marker2D9" type="Marker2D" parent="CarStartPositions" unique_id=652916178]
-position = Vector2(204, -115)
+position = Vector2(-203, -117)
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1177847594]
+
+[node name="Label" type="Label" parent="CanvasLayer" unique_id=1129678798]
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -64.5
+offset_right = 64.5
+offset_bottom = 23.0
+grow_horizontal = 2
+text = "you fucking suck"
 
 [connection signal="body_entered" from="Borders/FinishArea2D" to="." method="_on_area_2d_body_entered"]
 [connection signal="body_entered" from="Borders/FinishArea2D" to="." method="_on_finish_area_2d_body_entered"]

@@ -1,5 +1,5 @@
 78098b89c88a74ebe8c20117b8754620
-::res://::1795293646
+::res://::1796678793
 asset sources.txt::TextFile::-1::1795292205::0::1::::<><><>0<>0<><>::
 icon.svg::CompressedTexture2D::5991746675164270125::1795292205::1795292205::1::::<><><>0<>0<>b524d7562d655860d6e95c77f9f4f098<>res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex::
 README.md::TextFile::-1::1795281884::0::1::::<><><>0<>0<><>::
@@ -38,11 +38,12 @@ tree potted.png::CompressedTexture2D::3389544860567921485::1795292205::179529220
 ::res://graphics/player/::1795292205
 player_simple.png::CompressedTexture2D::3101742799475853270::1795292205::1795292205::1::::<><><>0<>0<>1c5e0eae2902f400d93138ed015c3d2b<>res://.godot/imported/player_simple.png-da0d067e94fb2205dce5f6ce7ba473b7.ctex::
 player_tileset.png::CompressedTexture2D::6843235375669234817::1795292205::1795292205::1::::<><><>0<>0<>21c29d67251e95d2bb7dfe9729d2bb88<>res://.godot/imported/player_tileset.png-4ca3aae43be08322f35644f77e38bfeb.ctex::
-::res://Scenes/::1795292205
-car.gd::GDScript::5046749174891820167::1795292205::0::1::::<>Area2D<><>0<>0<><>::
-car.tscn::PackedScene::6763087687513218705::1795292205::0::1::::<><><>0<>0<><>::uid://cd5xhsevs1vit::::res://Scenes/car.gd<>uid://ded8huv3lr1a7::::res://graphics/cars/yellow.png
-game.gd::GDScript::2080263026981193462::1795292205::0::1::::<>Node2D<><>0<>0<><>::
-game.tscn::PackedScene::1261632357709767348::1795292205::0::1::::<><><>0<>0<><>::uid://4vxvmd16aeo1::::res://Scenes/game.gd<>uid://doghmovcgeltw::::res://graphics/map.png<>uid://dghd7rii024ea::::res://Scenes/player.tscn<>uid://xrd141b2hfjn::::res://Scenes/Tree.tscn
+::res://Scenes/::1795296020
+Box.tscn::PackedScene::7079896307954955148::1795295172::0::1::::<><><>0<>0<><>::uid://y78osdw0bolc::::res://graphics/objects/box1.png
+car.gd::GDScript::5046749174891820167::1795294037::0::1::::<>Area2D<><>0<>0<><>::
+car.tscn::PackedScene::6763087687513218705::1795294691::0::1::::<><><>0<>0<><>::uid://cd5xhsevs1vit::::res://Scenes/car.gd<>uid://ded8huv3lr1a7::::res://graphics/cars/yellow.png
+game.gd::GDScript::2080263026981193462::1795294325::0::1::::<>Node2D<><>0<>0<><>::
+game.tscn::PackedScene::1261632357709767348::1795296020::0::1::::<><><>0<>0<><>::uid://4vxvmd16aeo1::::res://Scenes/game.gd<>uid://doghmovcgeltw::::res://graphics/map.png<>uid://dghd7rii024ea::::res://Scenes/player.tscn<>uid://xrd141b2hfjn::::res://Scenes/Tree.tscn<>uid://c74s4fvhlodb5::::res://Scenes/Box.tscn<>uid://cxutqp0hti8vw::::res://graphics/objects/bench.png<>uid://beho7qo80tneo::::res://graphics/objects/bin.png<>uid://b778fphjcav0::::res://graphics/objects/light.png<>uid://oqgtp468wc6x::::res://graphics/objects/sign.png<>uid://cfe22lwgaf1k2::::res://graphics/objects/traffic.png<>uid://boj6kq1t4mduj::::res://graphics/objects/tree potted.png<>uid://b8fq8sgkmu4dx::::res://graphics/objects/green car.png
 player.gd::GDScript::3890670334865035181::1795292205::0::1::::<>CharacterBody2D<><>0<>0<><>::
-player.tscn::PackedScene::7595085959222546404::1795292205::0::1::::<><><>0<>0<><>::uid://bvow1in7idxld::::res://Scenes/player.gd<>uid://c4q6c7mxqh78h::::res://graphics/player/player_tileset.png
-Tree.tscn::PackedScene::1649667970537454427::1795292205::0::1::::<><><>0<>0<><>::uid://d0so81ys3820n::::res://graphics/objects/tree1.png
+player.tscn::PackedScene::7595085959222546404::1795294522::0::1::::<><><>0<>0<><>::uid://bvow1in7idxld::::res://Scenes/player.gd<>uid://c4q6c7mxqh78h::::res://graphics/player/player_tileset.png
+Tree.tscn::PackedScene::1649667970537454427::1795294537::0::1::::<><><>0<>0<><>::uid://d0so81ys3820n::::res://graphics/objects/tree1.png
